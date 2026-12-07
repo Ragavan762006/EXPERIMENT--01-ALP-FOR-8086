@@ -1,19 +1,21 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+
+## Name :Ragavan E
+
+## Roll no : 212223040160
 
 
 
 
 
-## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
-## Components required: 8086  emulator 
-## Theory 
+# Aim: 
+To Write and execute ALP on fundamental arithmetic and logical operations
+# Components required: 8086  emulator 
+# Theory 
 Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as EMU8086, is an emulator of the program 8086 microprocessor. It is developed with a built-in 8086 assembler. This application is able to run programs on both PC desktops and laptops. This tool is primarily designed to copy or emulate hardware. These include the memory of a program, CPU, RAM, input and output devices, and even the display screen. There are instructions to follow when using this emulator. It can be executed into one of the two ways: backward or forward. There are also examples of assembly source code included. With this, it allows the programming of assembly language, reverse engineering, hardware architecture, and creating miniature operating system (OS). The user interface of 8086 Microprocessor Emulator is simple and easy to manage. There are five major buttons with icons and titles included. These are “Load”, “Reload”, “Step Back”, “Single Step”, and “Run”. Above those buttons is the menu that includes “File”, “View”, “Virtual Devices”, “Virtual Drive”, and “Help”. Below the buttons is a series of choices that are usually in numbers and codes. At the leftmost part is an area called “Registers” with an indication of either “H” or “L”. The other side is divided into two, which enables users to manually reset, debug, flag, etc. What is 8086 emulator emu8086 is an emulator of Intel 8086 (AMD compatible) microprocessor with integrated 8086 assembler and tutorials for beginners. Emulator runs programs like the real microprocessor in step-by-step mode. it shows registers, memory, stack, variables and flags.
 
 
- ## Running the Emulator :
+# Running the Emulator :
 1.	Download and install emu8086 (www.emu8086.com) It is usually installed in C:\EMU8086 subfolder in the “Windows” directory
 2.	  Run  emu8086 icon (on the desktop or in the c:\EMU8086 folder of window) It has green color 
  
@@ -75,29 +77,166 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 
-## Programs for arithmetic  operations
+# Programs for arithmetic  operations
 
-## Addition  of 8 bit ALP 
+## Addition  of 16 bit ALP 
 
-
+```
+MOV AX,1234H
+MOV BX,2345H
+ADD AX,BX
+HLT
+```
 
 ## Output  
+
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/c8cc017b-34c4-46b8-9779-aef72e947cfa" />
+
+
  
-## Subtraction   of 8 bit numbers  ALP 
+## Subtraction of 16 bit numbers  ALP 
+
+```
+MOV AX,5436H
+MOV BX,8764H
+SUB AX,BX
+HLT
+```
  
 ## Output  
-## Multiplication alp 
- ## Output  
 
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/38c35e6d-f6a7-4048-b216-f46d65aaea31" />
 
-## Division alp 
+## Multiplication of 16 bit numbers  ALP
+
+```
+MOV AX,356CH
+MOV BX,467DH
+MUL BX
+HLT
+```
 
 ## Output  
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/5a280cc7-db9b-46bf-a446-2f84513dcb02" />
+
+
+
+## Division of 16 bit numbers  ALP 
+
+```
+MOV AX,5467H
+MOV BX,2345H
+DIV BX
+HLT
+```
+
+## Output  
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/a99c6b10-bd31-408d-85ca-50829a6c402a" />
+
+
+# Programs for logical  operations
+
+## AND of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+AND BX,CX
+HLT
+```
+
+## OUTPUT
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/5b522cc0-71fd-49fc-8ed1-8694e1eaccfe" />
+
+## NAND of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+AND BX,CX
+NOT BX
+HLT
+```
+## OUTPUT
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/f7171ca9-9141-4167-ba03-4b69be232f74" />
+
+
+## OR of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+OR BX,CX 
+HLT
+```
+
+## OUTPUT
+
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/b58efa45-8b26-45de-8338-8902ac60d903" />
+
+## NOR of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+OR BX,CX
+NOT BX
+HLT
+```
+
+## OUTPUT
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/ae29efc7-04ca-4b02-9308-e4fd067a02bc" />
+
+## XOR of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+XOR BX,CX
+HLT
+```
+
+## OUTPUT
+
+<img width="1917" height="1195" alt="image" src="https://github.com/user-attachments/assets/3423f5ad-087e-47ee-8b20-3e63da4f19ff" />
+
+## XNOR of 16 bit numbers ALP
+
+```
+MOV BX,3527H
+MOV CX,2968H
+XOR BX,CX
+NOT BX
+HLT
+```
+
+## OUTPUT
+
+<img width="1917" height="1196" alt="image" src="https://github.com/user-attachments/assets/03faa7a2-cf2c-4437-a745-ffa4bcc60cb8" />
+
+## NOT of 16 bit numbers ALP
+
+```
+MOV AX,276DH
+NOT AX
+HLT
+```
+
+## OUTPUT
+
+<img width="1912" height="1198" alt="image" src="https://github.com/user-attachments/assets/33c44786-89a7-48fc-bf37-bb287318a406" />
+
+
 
 
 ## Result :
  
-
+The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
 
 
 
